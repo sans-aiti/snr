@@ -1,0 +1,8 @@
+InpMinGapAtr=0.75||0.25||0.25||2.50||Y
+InpBufferPct=0.50||0.20||0.20||10.00||Y
+InpSlBufferPct=50.00||1.00||1.00||100.00||Y
+InpTradeDir=0||0||1||2||Y
+InpLot=0.01||0.01||0.01||10.00||N
+InpMaxPositions=5||1||1||10||Y
+InpShowLines=true||0||0||0||N
+InpMagicNumber=882026||0||0||0||N
